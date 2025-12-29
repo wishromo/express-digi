@@ -1,0 +1,44 @@
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"59.374\"}","timestamp":"2025-12-29T08:31:25.300Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"15.352\"}","timestamp":"2025-12-29T08:31:29.206Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"1.108\"}","timestamp":"2025-12-29T08:31:32.931Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":1,\"name\":\"Wilkinsonshire\",\"price\":904.49}","timestamp":"2025-12-29T08:34:20.842Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"53.961\"}","timestamp":"2025-12-29T08:34:20.875Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":1,\"name\":\"Stromanchester\",\"price\":239.12}","timestamp":"2025-12-29T08:35:40.516Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"44.525\"}","timestamp":"2025-12-29T08:35:40.532Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":2,\"name\":\"East Jefferey\",\"price\":149.16}","timestamp":"2025-12-29T08:35:44.483Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"3.087\"}","timestamp":"2025-12-29T08:35:44.488Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":3,\"name\":\"North Nobleburgh\",\"price\":117.07}","timestamp":"2025-12-29T08:35:46.154Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"1.524\"}","timestamp":"2025-12-29T08:35:46.156Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":4,\"name\":\"Sporerhaven\",\"price\":402.07}","timestamp":"2025-12-29T08:35:47.825Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"1.332\"}","timestamp":"2025-12-29T08:35:47.826Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Fetching all tea details","timestamp":"2025-12-29T08:35:58.991Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/teadetails\",\"status\":\"200\",\"responseTime\":\"2.649\"}","timestamp":"2025-12-29T08:35:58.995Z"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"Fetching all tea details","timestamp":"2025-12-29T08:37:43.136Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/teadetails\",\"status\":\"200\",\"responseTime\":\"15.021\"}","timestamp":"2025-12-29T08:37:43.163Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":1,\"name\":\"Highland\",\"price\":172.87}","timestamp":"2025-12-29T08:37:56.687Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"63.876\"}","timestamp":"2025-12-29T08:37:56.690Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":2,\"name\":\"Muellerfort\",\"price\":658.49}","timestamp":"2025-12-29T08:37:57.619Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"2.005\"}","timestamp":"2025-12-29T08:37:57.621Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":3,\"name\":\"Commerce City\",\"price\":511.2}","timestamp":"2025-12-29T08:37:59.724Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"1.064\"}","timestamp":"2025-12-29T08:37:59.725Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":4,\"name\":\"West Jacques\",\"price\":341.45}","timestamp":"2025-12-29T08:38:00.930Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"4.715\"}","timestamp":"2025-12-29T08:38:00.933Z"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"Fetching all tea details","timestamp":"2025-12-29T08:38:15.943Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/teadetails\",\"status\":\"200\",\"responseTime\":\"9.014\"}","timestamp":"2025-12-29T08:38:15.953Z"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"Fetching all tea details","timestamp":"2025-12-29T08:38:49.576Z"}
+{"level":"\u001b[31merror\u001b[39m","message":"This is a sample error log for fetching tea details","timestamp":"2025-12-29T08:38:49.595Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/teadetails\",\"status\":\"200\",\"responseTime\":\"26.256\"}","timestamp":"2025-12-29T08:38:49.606Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":1,\"name\":\"Murphyton\",\"price\":762.53}","timestamp":"2025-12-29T08:38:58.288Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"48.400\"}","timestamp":"2025-12-29T08:38:58.289Z"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"Fetching all tea details","timestamp":"2025-12-29T08:39:08.309Z"}
+{"level":"\u001b[31merror\u001b[39m","message":"This is a sample error log for fetching tea details","timestamp":"2025-12-29T08:39:08.313Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/teadetails\",\"status\":\"200\",\"responseTime\":\"5.215\"}","timestamp":"2025-12-29T08:39:08.315Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":2,\"name\":\"Port Vitaport\",\"price\":55.73}","timestamp":"2025-12-29T08:39:20.749Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"3.450\"}","timestamp":"2025-12-29T08:39:20.753Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":3,\"name\":\"Glendora\",\"price\":331.95}","timestamp":"2025-12-29T08:39:21.589Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"1.150\"}","timestamp":"2025-12-29T08:39:21.591Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"Adding new tea: {\"id\":4,\"name\":\"Tiffanyland\",\"price\":979.22}","timestamp":"2025-12-29T08:39:23.107Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/tea\",\"status\":\"201\",\"responseTime\":\"1.474\"}","timestamp":"2025-12-29T08:39:23.109Z"}
+{"level":"\u001b[33mwarn\u001b[39m","message":"Fetching all tea details","timestamp":"2025-12-29T08:39:27.828Z"}
+{"level":"\u001b[31merror\u001b[39m","message":"This is a sample error log for fetching tea details","timestamp":"2025-12-29T08:39:27.829Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/teadetails\",\"status\":\"200\",\"responseTime\":\"1.106\"}","timestamp":"2025-12-29T08:39:27.830Z"}

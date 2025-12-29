@@ -1,11 +1,28 @@
 import express from "express";
 import { config } from "dotenv";
-
+import logger from "./logger.js";
+import morgan from "morgan";
 config();
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-
+const morganFormat = ":method :url :status :response-time ms";
+//use morgan for logging HTTP requests middleware
+app.use(
+  morgan(morganFormat, {
+    stream: {
+      write: (message) => {
+        const logObject = {
+          method: message.split(" ")[0],
+          url: message.split(" ")[1],
+          status: message.split(" ")[2],
+          responseTime: message.split(" ")[3],
+        };
+        logger.info(JSON.stringify(logObject));
+      },
+    },
+  })
+);
 // middleware FIRST
 app.use(express.json());
 
@@ -29,12 +46,12 @@ app.get("/coffee", (req, res) => {
 // ➕ add new tea
 app.post("/tea", (req, res) => {
   const { name, price } = req.body;
-
   if (!name || !price) {
     return res.status(400).json({ message: "Name and price are required" });
   }
 
   const newTea = { id: nextId++, name, price };
+  logger.info(`Adding new tea: ${JSON.stringify(newTea)}`);
   teaData.push(newTea);
 
   res.status(201).json(newTea);
@@ -42,6 +59,8 @@ app.post("/tea", (req, res) => {
 
 // 📋 get all teas
 app.get("/teadetails", (req, res) => {
+  logger.warn("Fetching all tea details");
+  logger.error("This is a sample error log for fetching tea details");
   res.status(200).json(teaData);
 });
 
